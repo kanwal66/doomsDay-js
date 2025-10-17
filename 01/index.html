@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        var birthYear = prompt("enter birth year");
+        var birthMonths = prompt("enter birth months");
+        var birthDays = prompt("enter birth Days");
+
+     
+        birthYear = parseInt(birthYear);
+        birthMonths = parseInt(birthMonths);
+        birthDays = parseInt(birthDays);
+
+   
+        var birthDate = new Date(birthYear, birthMonths - 1, birthDays);
+        var today = new Date();
+
+        var diffInTime = today.getTime() - birthDate.getTime();
+
+        var ageYears = Math.floor(diffInTime / (1000 * 60 * 60 * 24 * 365));
+        var ageDays = Math.floor(diffInTime / (1000 * 60 * 60 * 24));
+
+        alert("You are " + ageYears + " years old.\n" +
+              "You have lived approximately " + ageDays + " days.");
+
+    </script>
+</body>
+
+</html>
